@@ -4,7 +4,7 @@
 %global __requires_exclude_from ^/opt/Postman/.*$
 
 Name:           postman
-Version:        12.40.4
+Version:        12.41.0
 Release:        %autorelease
 Summary:        Postman API Platform
 
